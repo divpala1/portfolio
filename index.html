@@ -737,6 +737,51 @@
             margin-top: .5rem
         }
 
+        /* CERTIFICATIONS */
+        #certifications {
+            border-top: 1px solid var(--rule)
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem
+        }
+
+        .cert-card {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 1.5rem;
+            border: 1px solid var(--rule)
+        }
+
+        .cert-icon {
+            width: 44px;
+            height: 44px;
+            border: 1px solid var(--rule);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--gold)
+        }
+
+        .cert-name {
+            font-size: .95rem;
+            font-weight: 400;
+            line-height: 1.5;
+            color: var(--ink)
+        }
+
+        .cert-meta {
+            font-size: .7rem;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            color: var(--ink-faint);
+            margin-top: .3rem
+        }
+
         /* CONTACT */
         #contact {
             background: var(--ink);
@@ -936,6 +981,7 @@
             <li><a href="#experience">Experience</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
@@ -1810,11 +1856,70 @@
         </div>
     </section>
 
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+        <div class="section-wrap">
+            <div class="section-header reveal">
+                <span class="section-num">04</span>
+                <h2 class="section-title">Certifications</h2><span class="section-rule"></span>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cisco.svg" width="20" height="20"
+                            alt="" style="filter: invert(55%) sepia(60%) saturate(500%) hue-rotate(155deg);"></div>
+                    <div>
+                        <div class="cert-name">CCNA Routing and Switching: Routing and Switching Essentials</div>
+                        <div class="cert-meta">Cisco</div>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><svg width="18" height="18" viewBox="0 0 24 24">
+                            <path fill="#F25022" d="M1 1h10.5v10.5H1z" />
+                            <path fill="#7FBA00" d="M12.5 1H23v10.5H12.5z" />
+                            <path fill="#00A4EF" d="M1 12.5h10.5V23H1z" />
+                            <path fill="#FFB900" d="M12.5 12.5H23V23H12.5z" />
+                        </svg></div>
+                    <div>
+                        <div class="cert-name">MTA: Introduction to Programming Using Python</div>
+                        <div class="cert-meta">Microsoft · 2021</div>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/python.svg" width="20" height="20"
+                            alt="" style="filter: invert(35%) sepia(80%) saturate(500%) hue-rotate(190deg);"></div>
+                    <div>
+                        <div class="cert-name">Python Programming Essentials</div>
+                        <div class="cert-meta">Python</div>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/python.svg" width="20" height="20"
+                            alt="" style="filter: invert(35%) sepia(80%) saturate(500%) hue-rotate(190deg);"></div>
+                    <div>
+                        <div class="cert-name">Python Data Representation</div>
+                        <div class="cert-meta">Python</div>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="5" y="5" width="14" height="14" rx="2" />
+                            <rect x="9" y="9" width="6" height="6" />
+                            <path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" />
+                        </svg></div>
+                    <div>
+                        <div class="cert-name">Fundamentals of Artificial Intelligence and Machine Learning</div>
+                        <div class="cert-meta">AI &amp; ML</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- CONTACT -->
     <section id="contact">
         <div class="section-wrap">
             <div class="section-header">
-                <span class="section-num">04</span>
+                <span class="section-num">05</span>
                 <h2 class="section-title">Contact</h2>
                 <span class="section-rule" style="background:rgba(255,255,255,0.1)"></span>
             </div>
